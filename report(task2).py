@@ -1,0 +1,5 @@
+file = open("report.txt","w")
+file.write("Mini Vulnerability Report\n")
+file.write("-----------------------\n")
+file.write("Port 23 Open : Telnet Detected\n")
+file.close()
